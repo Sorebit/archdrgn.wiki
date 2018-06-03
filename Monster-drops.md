@@ -43,7 +43,7 @@
 | *Nothing* | ~40%   | 20/50  |
 
 **Snake** `ID: 8` `HP: 12?`
-* 
+ 
 | Item      | Chance | Fights |
 | :-------: |:------:| :-----:|
 | String  | ~%   | 1/  |
