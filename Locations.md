@@ -1,6 +1,13 @@
+## Coordinates
 | Location    | Type    | X  | Y  |
 | :---------: |:-------:|:--:| :-:|
 | The Cliffs  | Fight   | 8  | 2  |
 | The Coast   | Fishing | 12 | 5  |
 | Nightleaf   | Item    | 18 | 8  |
 | Dragon Cave | Misc    | 19 | 7  |
+
+## Details
+
+### Dragon Cave
+- **Description:** Huge cave system once inhabited by adventurers and their dragons, but long abandoned and forgotten.
+- **Details:** Can be used once to permanently increase by one the number of dragons a user can keep.
