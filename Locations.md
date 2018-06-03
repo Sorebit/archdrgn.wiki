@@ -11,3 +11,7 @@
 ### Dragon Cave
 - **Description:** Huge cave system once inhabited by adventurers and their dragons, but long abandoned and forgotten.
 - **Details:** Can be used once to permanently increase by one the number of dragons a user can keep.
+
+### Nightleaf
+- **Description:** A strange plant with a very short lifespan.
+- **Details:** Can be visited once a day to collect 1x Nightleaf.
