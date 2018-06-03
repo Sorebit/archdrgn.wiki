@@ -24,9 +24,9 @@
 
 | Item      | Chance | Fights |
 | :-------: |:------:| :-----:|
-| Raw Meat  | ~%     | 4/     |
-| Leather   | ~%     | 2/     |
-| *Nothing* | ~%     | 8/     |
+| Raw Meat  | ~36%   | 18/50  |
+| Leather   | ~24%   | 12/50  |
+| *Nothing* | ~40%   | 20/50  |
 
 **Phantom**
 
