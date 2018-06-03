@@ -1,5 +1,3 @@
-# Monster drops
-
 **White Rat** `ID: 1` `HP: 8?`
 
 | Item      | Chance | Fights |
