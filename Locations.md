@@ -1,3 +1,6 @@
+### Unlockable locations
+Following list doesn't consider locations available at the beginning (eg. Home, Trade District).
+
 ## Coordinates
 | Location    | Type    | X  | Y  |
 | :---------: |:-------:|:--:| :-:|
