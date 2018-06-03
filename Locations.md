@@ -1,4 +1,3 @@
-# Locations
 | Location   | Type    | X  | Y  |
 | :--------: |:-------:|:--:| :-:|
 | The Cliffs | Fight   | 8  | 2  |
