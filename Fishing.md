@@ -1,4 +1,4 @@
-Fishing can be done 4 times a day by a POST to `/map/fishing.html`
+Fishing can be done **4 times a day** by a `POST` request to `/map/fishing.html`
 - POST data found in original client:
   + `{"fish": "at the age old pond - a frog leaps into water - a deep resonance"}`
 - If nothing is catched, server has some internal PHP error. Response then looks like this:
