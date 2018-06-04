@@ -13,7 +13,7 @@ Following list doesn't consider locations available at the beginning (eg. Home, 
 
 ### Dragon Cave
 - **Description:** Huge cave system once inhabited by adventurers and their dragons, but long abandoned and forgotten.
-- **Details:** Can be used once to permanently increase by one the number of dragons a user can keep. Seems to disappear from the map the next day.
+- **Details:** Can be used once to permanently increase by one the number of dragons a user can keep. Seems to disappear from the map a day after it has been found.
 
 ### Nightleaf
 - **Description:** A strange plant with a very short lifespan.
