@@ -1,7 +1,14 @@
-### Unlockable locations
-Following list doesn't consider locations available at the beginning (eg. Home, Trade District).
+## Sending dragons
+One can send a dragon to a location blocked by web client simply specifying the X and Y coordinates.
 
-## Coordinates
+- First we end actions of a specified dragon by a `GET` request `/dragons/actionEnd/id.html` (where `id` is dragon's ID)
+- Then a `POST` request to `/index.php?c=map&a=send`
+  + Example data: `{ "dragon": 1001, "x": 19, "y": 7 }`
+- And finally following the redirect from previous step (usually to `/map/index.html`)
+
+
+## Unlockable locations
+
 | Location    | Type    | X  | Y  |
 | :---------: |:-------:|:--:| :-:|
 | The Cliffs  | Fight   | 8  | 2  |
