@@ -13,6 +13,7 @@ One can send a dragon to a location blocked by web client simply specifying the 
 | :---------: |:-------:|:--:| :-:|
 | The Cliffs  | Fight   | 8  | 2  |
 | The Coast   | Fishing | 12 | 5  |
+| The Lake    | Fishing | 22 | 2  |
 | Nightleaf   | Item    | 18 | 8  |
 | Dragon Cave | Misc    | 19 | 7  |
 
