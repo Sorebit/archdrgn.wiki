@@ -25,6 +25,7 @@ One can send a dragon to a location blocked by web client simply specifying the 
 ### Nightleaf
 - **Description:** A strange plant with a very short lifespan.
 - **Details:** Can be visited once a day to collect 1x Nightleaf.
+- **Collecting:** Can be collected by a `GET` to `/map/grabItem/nightleaf.html`
 
 ## Notes
 - [Dragon Cave](https://github.com/Sorebit/archdrgn/wiki/Map#dragon-cave) and [Nightleaf](https://github.com/Sorebit/archdrgn/wiki/Map#nightleaf) tend to change places and disappear. 
