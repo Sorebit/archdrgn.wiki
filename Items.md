@@ -3,7 +3,7 @@
 - Restores 100 HP
 
 **Raw Salmon:**
-- Restores 100 HP
+- Restores 50 HP
 
 **Raw Meat:**
-- Restores 100 HP
+- Restores 50 HP
